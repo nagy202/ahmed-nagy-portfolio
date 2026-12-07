@@ -66,7 +66,7 @@ html[lang=en] .bigname{font-size:min(15vw,250px);letter-spacing:.01em}
 .stats dd{font-size:13px;color:var(--mute);text-align:end}
 
 /* clients marquee */
-.clients{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;background:var(--ink)}
+.clients{direction:ltr;border-block:1px solid var(--line);overflow:hidden;padding:22px 0;background:var(--ink)}
 .track{display:flex;gap:56px;width:max-content;animation:slide 60s linear infinite;font-size:18px;font-weight:500;color:rgba(244,238,232,.55);direction:ltr}
 .track span{white-space:nowrap;display:flex;align-items:center;gap:56px}
 .track span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--ember)}
@@ -172,6 +172,7 @@ html[dir=rtl] .roles .y,html[dir=rtl] .awards .y{text-align:right}
 .plbar{width:min(1100px,100%);display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
 .plbar h2{font-size:26px}
 .plbar button{width:44px;height:44px;border-radius:50%;background:rgba(244,238,232,.1);font-size:20px;display:grid;place-items:center}
+.pldesc{width:min(1100px,100%);color:var(--mute);font-size:15px;margin-top:12px;text-align:center}
 .player video,.player img{max-width:min(1100px,100%);max-height:80vh;border-radius:14px;background:#000}
 
 /* reveal */
@@ -197,15 +198,32 @@ html[dir=rtl] .roles .y,html[dir=rtl] .awards .y{text-align:right}
   .stats{position:relative;inset:auto;width:auto;margin:28px var(--pad) 40px;display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
   .stats div{flex-direction:column;align-items:flex-start;gap:2px}
   .stats dd{text-align:start}
-  .featured{grid-template-columns:1fr}
-  .ftvid{max-width:340px;width:100%;margin:auto}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .card .t{font-size:19px}
-  .aigrid{grid-template-columns:1fr 1fr}
-  .aigrid figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}
-  .svc{grid-template-columns:1fr}
+  .featured{grid-template-columns:1fr;padding-block:72px;gap:28px}
+  .ftvid{max-width:250px;width:100%;margin:auto}
+  .fttext{text-align:center}.fttext p{margin-inline:auto}
+  /* rows that scroll sideways instead of very long grids */
+  .grid,.aigrid,.mosaic{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-inline:calc(var(--pad) * -1);padding-inline:var(--pad);padding-bottom:6px;scrollbar-width:none;columns:auto}
+  .grid::-webkit-scrollbar,.aigrid::-webkit-scrollbar,.mosaic::-webkit-scrollbar{display:none}
+  .card,.card.wide{flex:0 0 64vw;aspect-ratio:9/14;scroll-snap-align:start}
+  .card.wide{flex-basis:84vw;aspect-ratio:16/12}
+  .card .t{font-size:20px}
+  .aigrid figure,.aigrid figure:first-child{flex:0 0 80vw;aspect-ratio:16/10;scroll-snap-align:start}
+  .mosaic{margin-inline:0;padding-inline:var(--pad)}
+  .mosaic button{flex:0 0 auto;width:auto;margin:0;scroll-snap-align:start}
+  .mosaic img{height:300px;width:auto;max-width:none}
+  .work,.ai{padding-bottom:64px}
+  .ai,.services,.about,.faq,.stills{padding-top:72px}
+  .head{margin-bottom:20px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--pad) * -1);padding-inline:var(--pad);scrollbar-width:none}
+  .chip{flex:none}
+  .svc{grid-template-columns:1fr 1fr;gap:22px 16px;border:0;margin-top:20px}
+  .svc li,.svc li+li{padding:0!important}
+  .svc h3{font-size:22px;margin:8px 0 4px}.svc p{font-size:13.5px}
+  .about{border-radius:24px;padding-block:56px}
+  .abtop{margin-bottom:32px}
   .roles li,.awards li{grid-template-columns:1fr;gap:2px}
-  .mosaic{columns:2}
+  .contact{padding-block:96px}
+  .faq summary{font-size:16px}
   .nav .pill span{display:none}
 }
 @media (prefers-reduced-motion:reduce){

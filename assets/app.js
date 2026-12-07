@@ -57,6 +57,7 @@ const dlg = $('#player'), pv = $('#plVideo');
 function openPlayer(id) {
   const w = S.work.find(x => x.id === id); if (!w) return;
   $('#plTitle').textContent = nm(w);
+  $('#plDesc').textContent = w.dar ? t(w.dar, w.den) : '';
   pv.poster = `media/${id}_poster.jpg`; pv.src = `media/${id}.mp4`;
   dlg.showModal(); pv.play().catch(() => {});
 }
