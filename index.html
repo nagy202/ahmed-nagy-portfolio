@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أحمد ناجي | مخرج ومونتير في الإمارات والسعودية</title>
-<meta name="description" content="أحمد ناجي، مخرج ومصوّر ومونتير للبراندات في الإمارات والسعودية. أفلام قصيرة، ريلز، أفلام فعاليات، وفيديو بالذكاء الاصطناعي.">
-<meta property="og:title" content="Ahmed Nagy | Filmmaker and editor in the UAE and Saudi Arabia">
+<title>أحمد ناجي | مخرج ومصوّر في الإمارات والسعودية</title>
+<meta name="description" content="أحمد ناجي، مخرج ومصوّر للبراندات في الإمارات والسعودية. أفلام قصيرة، ريلز، أفلام فعاليات، مونتاج وتلوين، وفيديو بالذكاء الاصطناعي.">
+<meta property="og:title" content="Ahmed Nagy | Filmmaker in the UAE and Saudi Arabia">
 <meta property="og:description" content="Short films, reels, event films and AI video for brands across the UAE and Saudi Arabia.">
 <meta property="og:image" content="media/flag_poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#DCDFE4">
+<meta name="theme-color" content="#B3121B">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Alexandria:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css">
 <link rel="stylesheet" href="assets/style.css">
@@ -21,176 +21,166 @@
 <body>
 <a class="skip" href="#main" data-ar="تخطَّ إلى المحتوى" data-en="Skip to content">تخطَّ إلى المحتوى</a>
 
-<header class="bar">
-  <a class="brand" href="#top"><span class="rec" aria-hidden="true"></span><span data-ar="أحمد ناجي" data-en="Ahmed Nagy">أحمد ناجي</span></a>
-  <nav class="menu" aria-label="Main">
-    <a href="#bin" data-ar="الأعمال" data-en="Work">الأعمال</a>
-    <a href="#ai" data-ar="فيديو AI" data-en="AI video">فيديو AI</a>
+<header class="nav">
+  <a class="logo" href="#top"><span data-ar="أحمد ناجي" data-en="Ahmed Nagy">أحمد ناجي</span></a>
+  <nav class="links" aria-label="Main">
+    <a href="#work" data-ar="الأعمال" data-en="Work">الأعمال</a>
     <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
-    <a href="#faq" data-ar="أسئلة" data-en="FAQ">أسئلة</a>
+    <a href="#ai" data-ar="فيديو AI" data-en="AI video">فيديو AI</a>
+    <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
   </nav>
-  <div class="barend">
-    <button class="tbtn" id="lang" type="button">EN</button>
-    <a class="export wa" href="https://wa.me/971566193324"><i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i><span data-ar="ابعت فكرتك" data-en="Send your idea">ابعت فكرتك</span></a>
+  <div class="navend">
+    <button class="lang" id="lang" type="button">EN</button>
+    <a class="pill light wa" href="https://wa.me/971566193324"><i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i><span data-ar="واتساب" data-en="WhatsApp">واتساب</span></a>
   </div>
 </header>
 
 <main id="main">
-  <!-- The edit: scroll moves the playhead -->
-  <section class="edit" id="top" aria-label="Showreel timeline">
-    <div class="stick">
-      <div class="top">
-        <aside class="panel info" aria-live="polite">
-          <div class="tab"><span data-ar="معلومات" data-en="Info">معلومات</span></div>
-          <div class="intro">
-            <h1 data-ar="بصوّر وبمنتج أفلام للبراندات في الإمارات والسعودية" data-en="I shoot and edit films for brands in the UAE and Saudi Arabia">بصوّر وبمنتج أفلام للبراندات في الإمارات والسعودية</h1>
-            <p class="muted" data-ar="أنا أحمد ناجي. ده التايملاين بتاع شغلي: انزل بالسكرول والبلاي هيد هيمشي على الأفلام، ودوس على أي كليب يتشغل كامل بالصوت." data-en="I am Ahmed Nagy. This is the timeline of my work: scroll and the playhead runs through the films. Tap any clip to play it in full with sound.">أنا أحمد ناجي. ده التايملاين بتاع شغلي: انزل بالسكرول والبلاي هيد هيمشي على الأفلام، ودوس على أي كليب يتشغل كامل بالصوت.</p>
-          </div>
-          <div class="clipinfo">
-            <span class="label" id="ciLabel"></span>
-            <h2 id="ciTitle"></h2>
-            <p class="muted" id="ciDesc"></p>
-            <dl class="props">
-              <div><dt data-ar="المدة" data-en="Duration">المدة</dt><dd id="ciDur" class="mono"></dd></div>
-              <div><dt data-ar="النوع" data-en="Type">النوع</dt><dd id="ciType"></dd></div>
-            </dl>
-            <div class="acts">
-              <button class="btn dark" id="ciPlay" type="button"><i class="ph-fill ph-play" aria-hidden="true"></i><span data-ar="شغّل بالصوت" data-en="Play with sound">شغّل بالصوت</span></button>
-              <a class="btn wa" href="https://wa.me/971566193324"><i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i><span data-ar="عايز زيه" data-en="I want one like this">عايز زيه</span></a>
-            </div>
-          </div>
-        </aside>
-        <div class="panel monitor">
-          <div class="tab"><span data-ar="برنامج: شغل أحمد ناجي" data-en="Program: Ahmed Nagy reel">برنامج: شغل أحمد ناجي</span><span class="mono tc" id="tc">00:00:00:00</span></div>
-          <button class="screen" id="screen" type="button" aria-label="Play">
-            <video id="vA" muted loop playsinline preload="auto"></video>
-            <video id="vB" muted loop playsinline preload="auto"></video>
-            <span class="scrhint"><i class="ph-fill ph-play" aria-hidden="true"></i><span data-ar="دوس للتشغيل بالصوت" data-en="Tap to play with sound">دوس للتشغيل بالصوت</span></span>
-          </button>
-        </div>
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="h1">
+    <div class="hgrid">
+      <p class="tag"><span data-ar="مخرج ومصوّر" data-en="Filmmaker">مخرج ومصوّر</span><br><span class="en">FILM · EDIT · AI</span></p>
+      <p class="tag mid"><span data-ar="الإمارات والسعودية" data-en="UAE and Saudi Arabia">الإمارات والسعودية</span><br><span class="en">BASED IN SHARJAH</span></p>
+      <p class="tag end"><span class="dot" aria-hidden="true"></span><span data-ar="متاح لمشاريع جديدة" data-en="Open for new projects">متاح لمشاريع جديدة</span></p>
+    </div>
+    <div class="word" aria-hidden="true">NAGY</div>
+    <img class="cut" src="media/hero_cutout.webp" alt="" width="1155" height="1800" fetchpriority="high">
+    <div class="hcopy">
+      <h1 id="h1"><span data-ar="أحمد ناجي" data-en="Ahmed Nagy">أحمد ناجي</span></h1>
+      <p class="role" data-ar="أفلام وريلز للبراندات" data-en="Films and reels for brands">أفلام وريلز للبراندات</p>
+      <p class="sub" data-ar="بصوّر وبمنتج أفلام قصيرة، وأفلام فعاليات، وريلز، وبعمل فيديو بالذكاء الاصطناعي لما الفكرة أكبر من الميزانية." data-en="I shoot and edit short films, event films and reels, and I make AI video when the idea is bigger than the budget.">بصوّر وبمنتج أفلام قصيرة، وأفلام فعاليات، وريلز، وبعمل فيديو بالذكاء الاصطناعي لما الفكرة أكبر من الميزانية.</p>
+      <div class="ctas">
+        <a class="pill light big wa" href="https://wa.me/971566193324"><i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i><span data-ar="ابعت فكرتك" data-en="Send your idea">ابعت فكرتك</span></a>
+        <a class="pill ghost big" href="#work"><span data-ar="شوف الشغل" data-en="See the work">شوف الشغل</span><i class="ph ph-arrow-down" aria-hidden="true"></i></a>
       </div>
-      <div class="panel timeline">
-        <div class="tab"><span data-ar="سيكوانس ٠١" data-en="Sequence 01">سيكوانس ٠١</span><span class="hint"><i class="ph ph-mouse-scroll" aria-hidden="true"></i><span data-ar="انزل بالسكرول" data-en="Scroll to play">انزل بالسكرول</span></span></div>
-        <div class="tl">
-          <div class="heads" id="heads"></div>
-          <div class="lane" id="lane">
-            <div class="rail" id="rail">
-              <div class="ruler" id="ruler"></div>
-              <div class="tracks" id="tracks"></div>
-              <canvas class="wave" id="wave" aria-hidden="true"></canvas>
-            </div>
-            <div class="playhead" aria-hidden="true"><span></span></div>
-          </div>
-        </div>
-      </div>
+    </div>
+    <ul class="stats">
+      <li><b class="en">26</b><span data-ar="فيلم وريل" data-en="films and reels">فيلم وريل</span></li>
+      <li><b class="en">09</b><span data-ar="فيديو AI" data-en="AI videos">فيديو AI</span></li>
+      <li><b class="en">4K</b><span data-ar="تصوير وتسليم" data-en="shoot and delivery">تصوير وتسليم</span></li>
+    </ul>
+  </section>
+
+  <!-- STATEMENT (paper) -->
+  <section class="paper statement" aria-labelledby="stH">
+    <i class="star" aria-hidden="true">✦</i>
+    <div class="wrap">
+      <h2 id="stH" class="huge">
+        <span class="r" data-ar="بحوّل فكرتك" data-en="I turn your idea">بحوّل فكرتك</span>
+        <span class="r" data-ar="لفيلم الناس" data-en="into a film people">لفيلم الناس</span>
+        <span class="g"><span data-ar="بتكمّله" data-en="watch to the">بتكمّله</span> <span class="chip-vid" aria-hidden="true"><video src="media/flag_loop.mp4" muted loop playsinline autoplay></video></span> <span data-ar="للآخر" data-en="very end">للآخر</span></span>
+      </h2>
+      <p class="small" data-ar="تصوير، ومونتاج، وتلوين، وترجمة، وتسليم بكل المقاسات. من الفكرة لحد ما الفيديو ينزل." data-en="Filming, editing, colour, subtitles and delivery in every format. From the idea until the video goes live.">تصوير، ومونتاج، وتلوين، وترجمة، وتسليم بكل المقاسات. من الفكرة لحد ما الفيديو ينزل.</p>
+      <div class="four" id="four"></div>
     </div>
   </section>
 
-  <!-- Project bin: every film -->
-  <section class="sec" id="bin" aria-labelledby="binH">
-    <div class="wrap panel">
-      <div class="tab"><span data-ar="مشروع: كل الأعمال" data-en="Project: all work">مشروع: كل الأعمال</span><span class="mono" id="binCount"></span></div>
-      <div class="pad">
-        <h2 id="binH" data-ar="كل الأفلام في بِن واحد" data-en="Every film in one bin">كل الأفلام في بِن واحد</h2>
-        <div class="filters" id="filters" role="group" aria-label="Filter"></div>
-        <div class="bingrid" id="bingrid"></div>
+  <!-- WORK (ink) -->
+  <section class="ink work" id="work" aria-labelledby="wH">
+    <div class="wrap">
+      <div class="sechead">
+        <div class="bigword en" aria-hidden="true">SELECTED WORK</div>
+        <h2 id="wH" data-ar="أعمال مختارة" data-en="Selected work">أعمال مختارة</h2>
       </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter"></div>
+      <div class="cards" id="cards"></div>
+      <ol class="rows" id="rows"></ol>
     </div>
   </section>
 
-  <!-- AI bin -->
-  <section class="sec" id="ai" aria-labelledby="aiH">
-    <div class="wrap panel">
-      <div class="tab"><span data-ar="بِن: فيديو بالذكاء الاصطناعي" data-en="Bin: AI video">بِن: فيديو بالذكاء الاصطناعي</span><span class="mono">9 clips</span></div>
-      <div class="pad">
+  <!-- SERVICES (red over photo) -->
+  <section class="redphoto" id="services" aria-labelledby="svH">
+    <img class="bg" src="media/falcon_poster.jpg" alt="" loading="lazy">
+    <div class="wrap">
+      <i class="star w" aria-hidden="true">✦</i>
+      <h2 id="svH" class="huge white"><span data-ar="٣ حاجات" data-en="Three ways">٣ حاجات</span><br><span data-ar="تخلّي براندك" data-en="to make your brand">تخلّي براندك</span><br><span data-ar="ميتنسيش" data-en="unforgettable">ميتنسيش</span></h2>
+      <ol class="svc">
+        <li><b class="en">01</b><h3 data-ar="تصوير سينمائي" data-en="Cinematic filming">تصوير سينمائي</h3><p data-ar="فعاليات، ولقاءات، ومنتجات، وأفلام قصيرة، بإضاءة وتكوين سينمائي مش شكل فيديو موبايل." data-en="Events, interviews, products and short films, lit and framed like cinema rather than a phone video.">فعاليات، ولقاءات، ومنتجات، وأفلام قصيرة، بإضاءة وتكوين سينمائي مش شكل فيديو موبايل.</p></li>
+        <li><b class="en">02</b><h3 data-ar="مونتاج وتلوين" data-en="Editing and colour">مونتاج وتلوين</h3><p data-ar="بداية قوية في أول ٣ ثواني، وإيقاع مظبوط، وترجمة عربي وإنجليزي، وتلوين نهائي." data-en="A strong first three seconds, the right rhythm, Arabic and English subtitles and a finished grade.">بداية قوية في أول ٣ ثواني، وإيقاع مظبوط، وترجمة عربي وإنجليزي، وتلوين نهائي.</p></li>
+        <li><b class="en">03</b><h3 data-ar="فيديو بالذكاء الاصطناعي" data-en="AI video">فيديو بالذكاء الاصطناعي</h3><p data-ar="إعلانات ومشاهد بأدوات الذكاء الاصطناعي لما التصوير صعب أو مكلف، زي مشاريع لسه ما اتبنتش." data-en="Ads and scenes made with AI tools when a shoot is hard or costly, such as projects not built yet.">إعلانات ومشاهد بأدوات الذكاء الاصطناعي لما التصوير صعب أو مكلف، زي مشاريع لسه ما اتبنتش.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- AI (orange) -->
+  <section class="orange" id="ai" aria-labelledby="aiH">
+    <div class="wrap">
+      <div class="bigword dark en" aria-hidden="true">AI VIDEO</div>
+      <div class="aitop">
         <h2 id="aiH" data-ar="من غير كاميرا ولا درون" data-en="No camera, no drone">من غير كاميرا ولا درون</h2>
-        <p class="lead muted" data-ar="لقطات لمشروع عقاري اتعملت كلها بأدوات الذكاء الاصطناعي. نفس الذوق السينمائي، بتكلفة أقل ووقت أقصر، ومناسبة لمشاريع لسه ما اتبنتش." data-en="Shots for a real estate project made entirely with AI tools. The same cinematic taste for less money and time, and ideal for projects that are not built yet.">لقطات لمشروع عقاري اتعملت كلها بأدوات الذكاء الاصطناعي. نفس الذوق السينمائي، بتكلفة أقل ووقت أقصر، ومناسبة لمشاريع لسه ما اتبنتش.</p>
-        <div class="aigrid" id="aigrid"></div>
+        <p data-ar="لقطات لمشروع عقاري اتعملت كلها بأدوات الذكاء الاصطناعي. نفس الذوق السينمائي، بتكلفة أقل ووقت أقصر." data-en="Shots for a real estate project made entirely with AI tools. The same cinematic taste, for less money and less time.">لقطات لمشروع عقاري اتعملت كلها بأدوات الذكاء الاصطناعي. نفس الذوق السينمائي، بتكلفة أقل ووقت أقصر.</p>
       </div>
+      <div class="aigrid" id="aigrid"></div>
     </div>
   </section>
 
-  <!-- Services + process -->
-  <section class="sec" id="services" aria-labelledby="svcH">
-    <div class="wrap two">
-      <div class="panel">
-        <div class="tab"><span data-ar="إعدادات: الخدمات" data-en="Controls: services">إعدادات: الخدمات</span></div>
-        <div class="pad">
-          <h2 id="svcH" data-ar="كل اللي فيلمك محتاجه" data-en="Everything your film needs">كل اللي فيلمك محتاجه</h2>
-          <ul class="fx">
-            <li><i class="ph ph-video-camera" aria-hidden="true"></i><div><h3 data-ar="تصوير سينمائي" data-en="Cinematic filming">تصوير سينمائي</h3><p class="muted" data-ar="فعاليات، ولقاءات، ومنتجات، وأفلام قصيرة، بإضاءة وتكوين سينمائي مش شكل فيديو موبايل." data-en="Events, interviews, products and short films, lit and framed like cinema rather than a phone video.">فعاليات، ولقاءات، ومنتجات، وأفلام قصيرة، بإضاءة وتكوين سينمائي مش شكل فيديو موبايل.</p></div></li>
-            <li><i class="ph ph-film-slate" aria-hidden="true"></i><div><h3 data-ar="مونتاج وتلوين" data-en="Editing and colour">مونتاج وتلوين</h3><p class="muted" data-ar="ريلز الناس بتكمّلها للآخر: بداية قوية، وإيقاع مظبوط، وترجمة عربي وإنجليزي، وتلوين نهائي." data-en="Reels people watch to the end: a strong opening, the right rhythm, Arabic and English subtitles and a finished grade.">ريلز الناس بتكمّلها للآخر: بداية قوية، وإيقاع مظبوط، وترجمة عربي وإنجليزي، وتلوين نهائي.</p></div></li>
-            <li><i class="ph ph-sparkle" aria-hidden="true"></i><div><h3 data-ar="فيديو بالذكاء الاصطناعي" data-en="AI video">فيديو بالذكاء الاصطناعي</h3><p class="muted" data-ar="إعلانات ومشاهد بأدوات الذكاء الاصطناعي لما التصوير صعب أو مكلف." data-en="Ads and scenes made with AI tools when a shoot is hard or costly.">إعلانات ومشاهد بأدوات الذكاء الاصطناعي لما التصوير صعب أو مكلف.</p></div></li>
-          </ul>
-        </div>
+  <!-- PROCESS (ink) -->
+  <section class="ink process" id="process" aria-labelledby="prH">
+    <div class="wrap pgrid">
+      <div>
+        <h2 id="prH" class="h2" data-ar="طريقة الشغل" data-en="How it works">طريقة الشغل</h2>
+        <ol class="steps">
+          <li><b class="en">01</b><i class="ph ph-chat-circle-text" aria-hidden="true"></i><div><h3 data-ar="ابعت فكرتك على واتساب" data-en="Send your idea on WhatsApp">ابعت فكرتك على واتساب</h3><p data-ar="قولّي عايز إيه، ولمين، وفين هينزل الفيديو. هرد بأسئلة واضحة وعرض سعر." data-en="Tell me what you need, who it is for and where it will be posted. I reply with clear questions and a quote.">قولّي عايز إيه، ولمين، وفين هينزل الفيديو. هرد بأسئلة واضحة وعرض سعر.</p></div></li>
+          <li><b class="en">02</b><i class="ph ph-video-camera" aria-hidden="true"></i><div><h3 data-ar="نخطط ونصوّر" data-en="We plan and shoot">نخطط ونصوّر</h3><p data-ar="بنتفق على الفكرة واللقطات قبل يوم التصوير، عشان كل دقيقة في اللوكيشن تكون محسوبة." data-en="We agree on the idea and the shots before shoot day, so every minute on location counts.">بنتفق على الفكرة واللقطات قبل يوم التصوير، عشان كل دقيقة في اللوكيشن تكون محسوبة.</p></div></li>
+          <li><b class="en">03</b><i class="ph ph-film-strip" aria-hidden="true"></i><div><h3 data-ar="مونتاج وتلوين وتسليم" data-en="Edit, colour, deliver">مونتاج وتلوين وتسليم</h3><p data-ar="بتستلم الفيلم بالمقاسات اللي محتاجها: طولي للريلز، وعرضي ليوتيوب والشاشات." data-en="You get the film in the formats you need: vertical for Reels, horizontal for YouTube and screens.">بتستلم الفيلم بالمقاسات اللي محتاجها: طولي للريلز، وعرضي ليوتيوب والشاشات.</p></div></li>
+        </ol>
       </div>
-      <div class="panel" id="process">
-        <div class="tab"><span data-ar="قائمة التصدير: طريقة الشغل" data-en="Export queue: how it works">قائمة التصدير: طريقة الشغل</span></div>
-        <div class="pad">
-          <h2 data-ar="من رسالة لفيلم جاهز" data-en="From one message to a finished film">من رسالة لفيلم جاهز</h2>
-          <ol class="queue">
-            <li><div class="qrow"><span class="mono">01</span><h3 data-ar="ابعت فكرتك على واتساب" data-en="Send your idea on WhatsApp">ابعت فكرتك على واتساب</h3></div><p class="muted" data-ar="قولّي عايز إيه، ولمين، وفين هينزل الفيديو. هرد عليك بأسئلة واضحة وعرض سعر." data-en="Tell me what you need, who it is for and where it will be posted. I reply with clear questions and a quote.">قولّي عايز إيه، ولمين، وفين هينزل الفيديو. هرد عليك بأسئلة واضحة وعرض سعر.</p><span class="prog" style="--p:1"></span></li>
-            <li><div class="qrow"><span class="mono">02</span><h3 data-ar="نخطط ونصوّر" data-en="We plan and shoot">نخطط ونصوّر</h3></div><p class="muted" data-ar="بنتفق على الفكرة واللقطات قبل يوم التصوير، عشان كل دقيقة في اللوكيشن تكون محسوبة." data-en="We agree on the idea and the shots before shoot day, so every minute on location counts.">بنتفق على الفكرة واللقطات قبل يوم التصوير، عشان كل دقيقة في اللوكيشن تكون محسوبة.</p><span class="prog" style="--p:.66"></span></li>
-            <li><div class="qrow"><span class="mono">03</span><h3 data-ar="مونتاج وتلوين وتسليم" data-en="Edit, colour, deliver">مونتاج وتلوين وتسليم</h3></div><p class="muted" data-ar="بتستلم الفيلم بالمقاسات اللي محتاجها: طولي للريلز وتيك توك، وعرضي ليوتيوب والشاشات." data-en="You get the film in the formats you need: vertical for Reels and TikTok, horizontal for YouTube and screens.">بتستلم الفيلم بالمقاسات اللي محتاجها: طولي للريلز وتيك توك، وعرضي ليوتيوب والشاشات.</p><span class="prog" style="--p:.33"></span></li>
-          </ol>
-        </div>
-      </div>
+      <aside class="quote">
+        <i class="ph-fill ph-quotes" aria-hidden="true"></i>
+        <p data-ar="كل لقطة ليها سبب، وكل ثانية لازم تخلّي اللي بيتفرج يكمّل." data-en="Every shot has a reason, and every second has to earn the next one.">كل لقطة ليها سبب، وكل ثانية لازم تخلّي اللي بيتفرج يكمّل.</p>
+        <span class="sig" data-ar="أحمد ناجي" data-en="Ahmed Nagy">أحمد ناجي</span>
+      </aside>
     </div>
   </section>
 
-  <!-- Stills -->
-  <section class="sec" id="stills" aria-labelledby="stH">
-    <div class="wrap panel">
-      <div class="tab"><span data-ar="بِن: صور" data-en="Bin: stills">بِن: صور</span><span class="mono">28 stills</span></div>
-      <div class="pad">
-        <h2 id="stH" data-ar="صور من اللوكيشن" data-en="Frames from the field">صور من اللوكيشن</h2>
-        <div class="stills" id="stillsGrid"></div>
-      </div>
+  <!-- STILLS (paper) -->
+  <section class="paper stills" id="stills" aria-labelledby="phH">
+    <div class="wrap">
+      <div class="sechead"><div class="bigword en" aria-hidden="true">STILLS</div><h2 id="phH" data-ar="صور من اللوكيشن" data-en="Frames from the field">صور من اللوكيشن</h2></div>
+      <div class="mosaic" id="mosaic"></div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section class="sec" id="faq" aria-labelledby="faqH">
-    <div class="wrap panel narrow">
-      <div class="tab"><span data-ar="ملاحظات: أسئلة" data-en="Notes: FAQ">ملاحظات: أسئلة</span></div>
-      <div class="pad">
-        <h2 id="faqH" data-ar="قبل ما تكلّمني" data-en="Before you message">قبل ما تكلّمني</h2>
-        <div class="faq" id="faqList"></div>
-      </div>
+  <!-- FAQ (paper) -->
+  <section class="paper faqsec" id="faq" aria-labelledby="fqH">
+    <div class="wrap narrow">
+      <h2 id="fqH" class="h2 redtxt" data-ar="قبل ما تكلّمني" data-en="Before you message">قبل ما تكلّمني</h2>
+      <div class="faq" id="faqList"></div>
     </div>
   </section>
 
-  <!-- Export -->
-  <section class="sec" id="contact" aria-labelledby="exH">
-    <div class="wrap panel exportbox">
-      <div class="tab"><span data-ar="تصدير" data-en="Export">تصدير</span></div>
-      <div class="pad">
-        <h2 id="exH" class="big" data-ar="فكرتك جاهزة للتصدير؟" data-en="Is your idea ready to export?">فكرتك جاهزة للتصدير؟</h2>
-        <dl class="props wide">
-          <div><dt data-ar="الصيغة" data-en="Format">الصيغة</dt><dd data-ar="ريلز، فيلم قصير، فيلم فعالية، فيديو AI" data-en="Reel, short film, event film, AI video">ريلز، فيلم قصير، فيلم فعالية، فيديو AI</dd></div>
-          <div><dt data-ar="المكان" data-en="Location">المكان</dt><dd data-ar="الإمارات والسعودية" data-en="UAE and Saudi Arabia">الإمارات والسعودية</dd></div>
-          <div><dt data-ar="الوجهة" data-en="Destination">الوجهة</dt><dd class="mono" dir="ltr">WhatsApp +971 56 619 3324</dd></div>
-        </dl>
-        <p class="muted" data-ar="ابعت الفكرة والتاريخ، وهتوصلك الأسئلة وعرض السعر. الرسالة الأولى من غير أي التزام." data-en="Send the idea and the date and you get my questions and a quote. The first message comes with no commitment.">ابعت الفكرة والتاريخ، وهتوصلك الأسئلة وعرض السعر. الرسالة الأولى من غير أي التزام.</p>
-        <a class="btn blue lg wa" href="https://wa.me/971566193324"><i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i><span data-ar="صدّر على واتساب" data-en="Export to WhatsApp">صدّر على واتساب</span></a>
+  <!-- CONTACT (red) -->
+  <section class="red contact" id="contact" aria-labelledby="ctH">
+    <div class="wrap cgrid">
+      <div>
+        <div class="bigword white en" aria-hidden="true">LET’S SHOOT</div>
+        <h2 id="ctH" class="h2" data-ar="يلا نصوّرها صح" data-en="Let’s shoot it right">يلا نصوّرها صح</h2>
+        <p data-ar="ابعت الفكرة والتاريخ على واتساب، وهتوصلك الأسئلة وعرض السعر. الرسالة الأولى من غير أي التزام." data-en="Send the idea and the date on WhatsApp and you get my questions and a quote. The first message comes with no commitment.">ابعت الفكرة والتاريخ على واتساب، وهتوصلك الأسئلة وعرض السعر. الرسالة الأولى من غير أي التزام.</p>
+        <a class="pill light big wa" href="https://wa.me/971566193324"><i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i><span data-ar="ابعت فكرتك على واتساب" data-en="Send your idea on WhatsApp">ابعت فكرتك على واتساب</span></a>
       </div>
+      <ul class="contacts">
+        <li><a class="wa" href="https://wa.me/971566193324"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i><span class="en" dir="ltr">+971 56 619 3324</span></a></li>
+        <li><a href="https://www.instagram.com/ahmed_nagy.20/" target="_blank" rel="noopener"><i class="ph ph-instagram-logo" aria-hidden="true"></i><span class="en" dir="ltr">@ahmed_nagy.20</span></a></li>
+        <li><span><i class="ph ph-map-pin" aria-hidden="true"></i><span data-ar="الشارقة، الإمارات" data-en="Sharjah, UAE">الشارقة، الإمارات</span></span></li>
+      </ul>
     </div>
   </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap footrow">
-    <span class="muted" data-ar="© ٢٠٢٦ أحمد ناجي، الإمارات" data-en="© 2026 Ahmed Nagy, UAE">© ٢٠٢٦ أحمد ناجي، الإمارات</span>
-    <nav aria-label="Footer"><a href="https://www.instagram.com/ahmed_nagy.20/">Instagram</a><a href="privacy.html" data-ar="الخصوصية والشروط" data-en="Privacy and terms">الخصوصية والشروط</a></nav>
+  <div class="wrap frow">
+    <span data-ar="© ٢٠٢٦ أحمد ناجي" data-en="© 2026 Ahmed Nagy">© ٢٠٢٦ أحمد ناجي</span>
+    <span class="en">FILM · EDIT · AI</span>
+    <a href="privacy.html" data-ar="الخصوصية والشروط" data-en="Privacy and terms">الخصوصية والشروط</a>
   </div>
 </footer>
 
 <dialog id="player" aria-label="Video player">
-  <div class="plbar"><span id="plTitle"></span><button class="tbtn" id="plClose" type="button" aria-label="Close"><i class="ph ph-x" aria-hidden="true"></i></button></div>
+  <div class="plbar"><span id="plTitle"></span><button class="x" id="plClose" type="button" aria-label="Close"><i class="ph ph-x" aria-hidden="true"></i></button></div>
   <div class="plbody"><video id="plVideo" controls playsinline preload="metadata"></video></div>
 </dialog>
 <dialog id="lbx" aria-label="Photo">
-  <div class="plbar"><span></span><button class="tbtn" id="lbxClose" type="button" aria-label="Close"><i class="ph ph-x" aria-hidden="true"></i></button></div>
+  <div class="plbar"><span></span><button class="x" id="lbxClose" type="button" aria-label="Close"><i class="ph ph-x" aria-hidden="true"></i></button></div>
   <div class="plbody"><img id="lbxImg" alt=""></div>
 </dialog>
 
