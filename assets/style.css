@@ -180,7 +180,7 @@ p{text-wrap:pretty}
 /* ---------- export ---------- */
 .exportbox{max-width:860px;margin-bottom:12px}
 .exportbox .pad{display:grid;gap:16px;justify-items:start}
-.exportbox .big{font-size:36px;line-height:1.25}
+.big{font-size:36px;line-height:1.25}
 .props.wide{width:100%}
 
 .foot{padding:20px 12px 28px}
