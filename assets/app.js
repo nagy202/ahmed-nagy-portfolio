@@ -19,6 +19,11 @@ const vids = new IntersectionObserver(es => es.forEach(e => {
 /* ---------- render ---------- */
 function tile(w, cls) {
   const shape = w.wide ? 'h' : 'v';
+  if (w.big) return `<button class="tile v big rv" type="button" data-play="${w.id}" data-cat="${w.cat}" aria-label="${esc((L === 'ar' ? 'شغّل ' : 'Play ') + t({ar: w.ar, en: w.en}))}">
+    <video data-src="media/${w.id}_loop.mp4" poster="media/${w.id}_poster.jpg" muted loop playsinline preload="none"></video>
+    <span class="badge caption-3">${L === 'ar' ? 'جديد' : 'New'}</span>
+    <span class="meta"><span><span class="t heading-5">${esc(t({ar: w.ar, en: w.en}))}</span><span class="r body-5">${esc(t({ar: w.dar, en: w.den}))}</span><span class="play button-sm"><i class="ph-fill ph-play" aria-hidden="true"></i>${L === 'ar' ? 'شغّل بالصوت' : 'Play with sound'}</span></span><span class="dur caption-3">${esc(w.dur)}</span></span>
+  </button>`;
   return `<button class="tile ${shape} ${cls || ''} rv" type="button" data-play="${w.id}" data-cat="${w.cat}" aria-label="${esc((L === 'ar' ? 'شغّل ' : 'Play ') + t({ar: w.ar, en: w.en}))}">
     <video data-src="media/${w.id}_loop.mp4" poster="media/${w.id}_poster.jpg" muted loop playsinline preload="none"></video>
     <span class="meta"><span><span class="t title-3">${esc(t({ar: w.ar, en: w.en}))}</span><span class="r caption-4">${esc(t({ar: w.rar, en: w.ren}))}</span></span><span class="dur caption-3"><i class="ph-fill ph-play" aria-hidden="true"></i>${esc(w.dur)}</span></span>
@@ -130,7 +135,7 @@ lbx.addEventListener('click', e => { if (e.target === lbx || e.target.classList.
 /* ---------- 3D reel in the hero ---------- */
 let SY = 0;
 const hero = $('.hero'), canvas = $('#stage');
-const RING = ['illusions', 'qand', 'falcon', 'venice', 'alqara', 'runner', 'grounds', 'uaeday', 'workshop', 'omani', 'horses', 'mica'];
+const RING = ['flag', 'illusions', 'qand', 'falcon', 'venice', 'alqara', 'runner', 'grounds', 'uaeday', 'workshop', 'omani', 'horses', 'mica'];
 function startGL() {
   if (!window.THREE) throw new Error('no three');
   const mobile = innerWidth < 700;

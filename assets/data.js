@@ -14,6 +14,7 @@ window.SITE = {
 
   /* wide: true for 16:9 films. featured: shown as the big banner. */
   work: [
+    { id: 'flag', cat: 'events', big: true, dur: '0:25', ar: 'يوم العلم', en: 'Flag Day', rar: 'فيلم وطني', ren: 'National film', dar: 'أحدث شغلي: فيلم يوم العلم، متصوّر بالكامل بدقة 4K.', den: 'My latest work: the Flag Day film, shot entirely in 4K.' },
     { id: 'illusions', cat: 'films', wide: true, featured: true, dur: '7:19', ar: 'أوهام الواقع', en: 'Illusions of Reality', rar: 'فيلم قصير', ren: 'Short film', dar: 'مدينة تتكرر، وطبيب يكتشف إن مريضه مش حالة عادية.', den: 'A city that keeps repeating, and a doctor who finds his patient is no ordinary case.' },
     { id: 'alqara', cat: 'films', wide: true, dur: '0:39', ar: 'القارة', en: 'Alqara', rar: 'إعلان فيلم وثائقي', ren: 'Documentary trailer' },
     { id: 'workshop', cat: 'events', wide: true, dur: '1:11', ar: 'ورشة فنية', en: 'Art workshop', rar: 'فيلم فعالية', ren: 'Event film' },
@@ -29,7 +30,6 @@ window.SITE = {
     { id: 'ramadan', cat: 'events', dur: '1:21', ar: 'رمضان في الفرجان', en: 'Ramadan in the Freej', rar: 'فيلم فعالية', ren: 'Event film' },
     { id: 'mica', cat: 'sports', dur: '0:51', ar: 'أكاديمية برشلونة', en: 'Barça Academy', rar: 'ريل رياضي', ren: 'Sports reel' },
     { id: 'umrah', cat: 'events', dur: '1:21', ar: 'رحلة العمرة', en: 'Umrah journey', rar: 'فيلم فعالية', ren: 'Event film' },
-    { id: 'control', cat: 'events', dur: '0:51', ar: 'كواليس البث', en: 'Behind the broadcast', rar: 'فيلم كواليس', ren: 'Behind the scenes' },
     { id: 'ttp3', cat: 'sports', dur: '0:32', ar: 'TTP في الضباب', en: 'TTP in the fog', rar: 'ريل رياضي', ren: 'Sports reel' },
     { id: 'nursery', cat: 'events', dur: '1:12', ar: 'يوم في الحضانة', en: 'A day at the nursery', rar: 'فيلم فعالية', ren: 'Event film' },
     { id: 'ttp2', cat: 'sports', dur: '0:32', ar: 'TTP القوة والمرونة', en: 'TTP strength', rar: 'ريل رياضي', ren: 'Sports reel' },
