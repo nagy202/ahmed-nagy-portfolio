@@ -4,6 +4,33 @@ window.SITE = {
   waMsg: { ar: 'مرحبا أحمد، شفت موقعك وعندي فكرة فيلم:', en: 'Hi Ahmed, I saw your site and I have a film idea:' },
   instagram: 'https://www.instagram.com/ahmed_nagy.20/',
 
+  email: 'nagy49055@gmail.com',
+
+  /* numbers from the CV */
+  stats: [
+    { n: '150', p: '+', ar: 'فيديو من التصوير للتسليم', en: 'videos, shoot to delivery' },
+    { n: '1M', p: '+', ar: 'مشاهدة على المنصات', en: 'views across platforms' },
+    { n: '5', p: '+', ar: 'سنين خبرة', en: 'years behind the camera' },
+    { n: '3', p: '', ar: 'دول: مصر وتركيا والإمارات', en: 'countries: Egypt, Türkiye, UAE' }
+  ],
+
+  clients: ['Sharjah TV', 'inDrive Türkiye', 'Al-Futtaim', 'Ajman Municipality', 'Fujairah Media Forum', 'Sharjah Research, Technology & Innovation Park', 'Ajman Businesswomen Council', 'Emirates Pride Perfume', 'Kayan School', 'NNC UAE', 'UFO Company', 'Maraya', 'TTP Player Development', 'El Mashhad'],
+
+  /* experience, newest first */
+  roles: [
+    { y: '2025 –', ar: 'صانع محتوى بالذكاء الاصطناعي', en: 'AI content creator', par: 'فريلانس، الإمارات', pen: 'Freelance, UAE', dar: 'فيديوهات AI لشركة الفطيم اتعرضت على الشاشات الرئيسية في فعالياتها، وإعلان لمجلس سيدات أعمال عجمان.', den: 'AI films for Al-Futtaim shown on the main screens at its corporate events, and an ad for the Ajman Businesswomen Council.' },
+    { y: '2025 – 2026', ar: 'مدير تصوير', en: 'Director of photography', par: 'UFO Company، الإمارات', pen: 'UFO Company, UAE', dar: 'تصوير إنتاجات تجارية وترويجية، ومشاركة في إنتاج برنامج إذاعي من 8 حلقات على منصة مرايا.', den: 'Cinematography for corporate and promo productions, and co-producing an 8-episode radio show on Maraya.' },
+    { y: '2024 –', ar: 'مصوّر', en: 'Videographer', par: 'تلفزيون الشارقة والشارقة الرياضية والإذاعة', pen: 'Sharjah TV, Sharjah Sports & Radio', dar: 'تغطية فعاليات للسوشيال ميديا، وحملة تفاعلية تخطت 100 ألف مشاهدة، وحملة الموسم الكروي.', den: 'Event coverage for social media, an interactive campaign past 100K views, and the football season promo.' },
+    { y: '2025', ar: 'مخرج فيديو', en: 'Video director', par: 'inDrive، تركيا', pen: 'inDrive, Türkiye', dar: 'إخراج ريلز لحملة على مستوى تركيا، وإدارة فريق إنتاج من 10 أشخاص.', den: 'Directed Reels for a national campaign and led a 10-person production team.' },
+    { y: '2020 –', ar: 'مصوّر ومونتير فريلانس', en: 'Freelance videographer and editor', par: 'مصر، تركيا، الإمارات', pen: 'Egypt, Türkiye, UAE', dar: 'أكتر من 150 فيديو تجاري ووثائقي وسوشيال، من الفكرة والتصوير للمونتاج والتلوين والتسليم.', den: '150+ commercial, documentary and social videos, from concept and shoot to edit, grade and delivery.' }
+  ],
+
+  awards: [
+    { y: '2024', ar: 'البداية', en: 'The Beginning', dar: 'أفضل فيلم قصير ضد التدخين، من جمعية Sarıay.', den: 'Best Anti-Smoking Short Film, Sarıay Derneği.' },
+    { y: '2025', ar: 'أوهام الواقع', en: 'Illusions of Reality', dar: 'فيلم التخرج، وأعلى مشروع تقييمًا في البرنامج.', den: 'Graduation film, the highest-rated project in the programme.' },
+    { y: '2022 – 2025', ar: 'بكالوريوس راديو وسينما وتلفزيون', en: 'B.A. Radio, Cinema and Television', dar: 'جامعة إستينيه، إسطنبول، بتقدير امتياز.', den: 'Istinye University, Istanbul, graduated with excellence.' }
+  ],
+
   cats: [
     { k: 'all', ar: 'الكل', en: 'All' },
     { k: 'films', ar: 'أفلام', en: 'Films' },
